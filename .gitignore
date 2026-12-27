@@ -1,0 +1,62 @@
+# ============================================================
+# Kwonder Password Manager - .gitignore
+# ============================================================
+
+# --- 敏感数据与本地运行配置（严禁提交！）---
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+vault.db*
+vault_backup*.db
+config.dat
+passwords.dat
+passwords.dat.bak
+passwords_backup*.txt
+gui.properties
+theme.properties
+*.bak
+
+# --- 构建产物与临时目录 ---
+target/
+release/
+$out/
+out/
+build/
+package/
+dependency-reduced-pom.xml
+*.class
+*.jar
+*.war
+*.ear
+*.exe
+*.msi
+*.dll
+*.so
+*.dylib
+*.log
+
+# --- 便携版打包工具（build-windows.ps1 会按需下载 WiX）---
+tools/
+passwordManage/tools/
+
+# --- 工作区杂项与诊断文件 ---
+/ReadOnly
+
+# --- IDE 与编辑器 ---
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+*.swp
+*.swo
+*~
+
+# --- 操作系统文件 ---
+Thumbs.db
+Desktop.ini
+.DS_Store
