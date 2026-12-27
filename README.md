@@ -6,6 +6,7 @@
 ![Encryption](https://img.shields.io/badge/Encryption-AES--256--GCM-2E7D32)
 ![Version](https://img.shields.io/badge/Version-1.3.0-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?logo=windows&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 一款**本地优先、轻量安全**的 Windows 桌面端密码管理工具，基于 Java 21 + Swing + FlatLaf 构建，数据完全加密保存在本机 SQLite 保险库中，无需联网、无云端账号依赖。
 
@@ -48,7 +49,7 @@
 
 ## 下载与安装（Windows）
 
-前往本仓库的 **Releases** 页面下载安装包：
+前往本仓库的 [Releases 页面](https://github.com/kwonder0926/kwonder-password-manager/releases) 下载安装包：
 
 - `kwonder-password-manager-<version>.exe`：标准安装包（需要管理员权限，默认安装到 `Program Files`）
 - `kwonder-password-manager-peruser-<version>.exe`：当前用户安装包（无需管理员权限）
@@ -136,4 +137,10 @@ powershell -ExecutionPolicy Bypass -File .\build-windows.ps1 -Version 1.3.0 -Per
 
 ## 反馈与交流
 
-如遇到问题或有改进建议，欢迎通过 GitHub **Issues** 反馈。
+如遇到问题或有改进建议，欢迎通过 [GitHub Issues](https://github.com/kwonder0926/kwonder-password-manager/issues) 反馈。
+
+---
+
+## 开源协议
+
+本项目基于 [MIT License](LICENSE) 开源。
