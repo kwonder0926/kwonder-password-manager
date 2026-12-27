@@ -269,9 +269,9 @@ finally {
     $env:Path = $oldPath
 }
 
-$suffix = if ($PerUser) { "-PerUser" } else { "" }
+$suffix = if ($PerUser) { "-peruser" } else { "" }
 $installer = Join-Path $release "installer/KwonderPasswordManager-$Version.exe"
-$finalInstaller = Join-Path $release ("installer/" + $appName + $suffix + "-" + $Version + ".exe")
+$finalInstaller = Join-Path $release ("installer/kwonder-password-manager" + $suffix + "-" + $Version + ".exe")
 if (Test-Path -LiteralPath $finalInstaller) {
     Remove-Item -LiteralPath $finalInstaller -Force
 }

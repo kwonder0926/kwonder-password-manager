@@ -52,6 +52,9 @@ mvn clean package -DskipTests
 java -jar target/password-manager-1.3.0.jar
 
 # 打包 Windows EXE 安装包（会调用 jlink + jpackage + WiX）
+# 产物统一使用英文前缀，便于 GitHub Releases 识别：
+#   release/installer/kwonder-password-manager-<version>.exe
+#   release/installer/kwonder-password-manager-peruser-<version>.exe
 powershell -ExecutionPolicy Bypass -File .\build-windows.ps1 -Version 1.3.0
 # Per-User 安装包加 -PerUser
 ```
